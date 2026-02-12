@@ -1,0 +1,17 @@
+# Terraform cache (NEVER COMMIT)
+.terraform/
+
+# State files
+*.tfstate
+*.tfstate.*
+
+# Variables / secrets
+*.tfvars
+*.auto.tfvars
+
+# Crash logs
+crash.log
+
+# OS files
+.DS_Store
+Thumbs.db
